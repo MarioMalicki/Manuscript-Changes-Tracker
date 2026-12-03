@@ -1,11 +1,11 @@
 grouping,parent,percentage,lowerci,upperci,order,dataset,notes
-Title,,24,14,36,1,Title.csv,
-Study Design Description,Title,24,14,36,2,Title.csv,
+Title,,37,21,54,1,Title.csv,
+Study Design Description,Title,10,2,20,2,Title.csv,
 Authorship,,21,17,25,3,Authorship.csv,
-Number of Authors,Authorship,18,13,24,4,Authorship.csv,
-Authors Added,Authorship,18,13,24,5,Authorship.csv,
-Authors Removed,Authorship,18,13,24,6,Authorship.csv,
-Corresponding Author Change,Authorship,18,13,24,7,Authorship.csv,
+Number of Authors,Authorship,18,14,23,4,Authorship.csv,
+Authors Added,Authorship,15,9,21,5,Authorship.csv,
+Authors Removed,Authorship,3,1,5,6,Authorship.csv,
+Corresponding Author Change,Authorship,12,3,26,7,Authorship.csv,
 Abstract Conclusions,,6,1,16,8,Abstract.csv,"The included studies only looked at how conclusions were phrased in the abstracts."
 Sample Size,,10,6,15,9,Sample.csv,
 Sample Size Calculation,,6,3,12,10,SScalculation.csv,
