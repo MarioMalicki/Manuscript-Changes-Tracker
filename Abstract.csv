@@ -1,4 +1,16 @@
-﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear
-Shi,2021,Shi 2021,1,46,Medicine,last preprinted vs published,2019 to 2020
-Brierley,2022,Brierley 2022,5,184,Life and Medicine,first preprinted vs published,2019 to 2020
-Gehanno,2022,Gehanno 2022,18,124,Medicine,last preprinted vs published,2020 to 2021
+﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials,submitted vs last revised,2012,added or subtracted conclusions,
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials,submitted vs last revised,2012,added conclusions,Added
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials,submitted vs last revised,2012,subtracted conclusions,Removed
+Hopewell,2014,Hopewell2014,16,93,Clinical Trials,submitted vs last revised,2012,altered conclusions,Altered
+Shi,2021,Shi 2021,1,46,Medicine,last preprinted vs published,2019 to 2020,discordant study interpretations,
+Brierley,2022,Brierley 2022,1,184,Life and Medicine,first preprinted vs published,2019 to 2020,contradicting conclusion,
+Brierley,2022,Brierley 2022,128,184,Life and Medicine,first preprinted vs published,2019 to 2020,meaningful changes,Meaningful changes
+Brierley,2022,Brierley 2022,22,184,Life and Medicine,first preprinted vs published,2019 to 2020,major changes,Major changes
+Gehanno,2022,Gehanno 2022,18,124,Medicine,last preprinted vs published,2020 to 2021,effect changed direction or reported different uncertanties,
+Mikulic,2025,Mikulic2025,2,50,Nursing,first preprinted vs published,2019 to 2021,effect changed direction,
+Mikulic,2025,Mikulic2025,34,50,Nursing,first preprinted vs published,2019 to 2021,nonidentical,Non identical
+Mikulic,2025,Mikulic2025,3,50,Nursing,first preprinted vs published,2019 to 2021,conclusions added,Conclusions Added
+Mikulic,2025,Mikulic2025,7,50,Nursing,first preprinted vs published,2019 to 2021,conclusions removed,Conclusions Removed
+Mikulic,2025,Mikulic2025,0,50,Nursing,first preprinted vs published,2019 to 2021,conclusions added and removed,Conclusions Added and Removed
+Mikulic,2025,Mikulic2025,0,50,Nursing,first preprinted vs published,2019 to 2021,stylistic changes,Stylistic Changes
