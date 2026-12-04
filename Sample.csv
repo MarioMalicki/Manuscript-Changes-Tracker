@@ -6,12 +6,21 @@ Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,an
 Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,recrutiment number change,Recrutiment number change
 Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,non matching numbers for any sampling or analysis,Every number change
 Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,typographical error,Typographical errors
+Shi,2021,Shi2021,6,44,Medicine (medRxiv),last preprinted vs published,2019 to 2020,discordance in sample size,
+Shi,2021,Shi2021,5,44,Medicine (medRxiv),last preprinted vs published,2019 to 2020,larger sample size in the artcile,Increase
+Shi,2021,Shi2021,1,44,Medicine (medRxiv),last preprinted vs published,2019 to 2020,larger sample size in the preprint,Decrease
 Janda,2022,Janda2022,73,535,Medicine (medRxiv),last preprinted vs published,2020,discordance in sample size,
 Janda,2022,Janda2022,43,535,Medicine (medRxiv),last preprinted vs published,2020,sample larger in publication,Increase
-Janda,2022,Janda2022,30,535,Medicine (medRxiv),last preprinted vs published,2020,ssample larger in preprint,Decrease
-Kapp,2022,Kapp2022,0,78,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,
-Zeraatkar,2022,Zeraatkar2022,1,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,
-Bai,2023,Bai2023,7,119,Medicine (Multiple servers),first preprinted vs published,2021 to 2022,
-Morin,2023,Morin2023,3,21,Medicine (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,
-Davidson,2024,Davidson2024,9,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,
-Sterian,2024,Sterian2024,5,41,Mpox (medRxiv),first preprinted vs published,2022 to 2024,
+Janda,2022,Janda2022,30,535,Medicine (medRxiv),last preprinted vs published,2020,sample larger in preprint,Decrease
+Zeraatkar,2022,Zeraatkar2022,1,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,change in the number of randomized patients,
+Bai,2023,Bai2023,7,119,Medicine (Multiple servers),first preprinted vs published,2021 to 2022,overall sample size across all intervention groups,
+Bai,2023,Bai2023,5,119,Medicine (Multiple servers),first preprinted vs published,2021 to 2022,larger sample size in the artcile,Increase
+Bai,2023,Bai2023,2,119,Medicine (Multiple servers),first preprinted vs published,2021 to 2022,larger sample size in the preprint,Decrease
+Morin,2023,Morin2023,3,21,Medicine (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,change in sample size,
+Davidson,2024,Davidson2024,9,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,number of participants with outcome events or the number of participants analyzed,
+Sterian,2024,Sterian2024,5,41,Mpox (medRxiv),first preprinted vs published,2022 to 2024,sample size,
+Sterian,2024,Sterian2024,3,41,Mpox (medRxiv),first preprinted vs published,2022 to 2024,larger sample size in the article,Increase
+Sterian,2024,Sterian2024,2,41,Mpox (medRxiv),first preprinted vs published,2022 to 2024,larger sample size in the preprint,Decrease
+Mikulic,2025,Mikulic2025,3,50,Nursing,first preprinted vs published,2019 to 2021,sample size,
+Mikulic,2025,Mikulic2025,2,50,Nursing,first preprinted vs published,2019 to 2021,larger sample size in the article,Increase
+Mikulic,2025,Mikulic2025,1,50,Nursing,first preprinted vs published,2019 to 2021,larger sample size in the preprint,Decrease
