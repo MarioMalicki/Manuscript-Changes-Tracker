@@ -1,8 +1,13 @@
-﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear
-Gardner,1990,Gardner1990,1,45,General Medicine and Clinical Trials (BMJ),submitted vs published,1988
-Kazi,2022,Kazi2022,1,84,imaging diagnostic test accuracy,submitted vs last revised,2014 to 2020
-Carneiro,2020,Carneiro2020,2,56,Life (bioRxiv),first preprinted vs published,2016 to 2018
-Zeraatkar,2022,Zeraatkar2022,3,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021
-Arnau,2003,Arnau2003,9,43,Internal Medicine (Medicina Clinic),submitted vs published,2000 to 2001
-Hopewell,2014,Hopewell2014,11,93,Clinical Trials (BMC),submitted vs last revised,2012
-Hudda,2023,Hudda2023,2,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021
+﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
+Gardner,1990,Gardner1990,1,45,General Medicine and Clinical Trials (BMJ),submitted vs published,1988,calculation reporting,
+Hopewell,2014,Hopewell2014,11,93,Clinical Trials (BMC),submitted vs last revised,2012,calculation added or removed,
+Hopewell,2014,Hopewell2014,9,93,Clinical Trials (BMC),submitted vs last revised,2012,calculation added,Added
+Hopewell,2014,Hopewell2014,2,93,Clinical Trials (BMC),submitted vs last revised,2012,calculation removed,Removed
+Carneiro,2020,Carneiro2020,2,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,calculation reporting (full or partial),
+Carneiro,2020,Carneiro2020,2,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,calculation added,Added
+Carneiro,2020,Carneiro2020,0,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,calculation removed,Removed
+Kazi,2022,Kazi2022,1,84,imaging diagnostic test accuracy,submitted vs last revised,2014 to 2020,sample size determination,
+Hudda,2023,Hudda2023,2,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,calculation reporting,
+Hudda,2023,Hudda2023,2,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,calculation reporting,
+Hudda,2023,Hudda2023,2,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,calculation added,Added
+Hudda,2023,Hudda2023,0,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,calculation removed,Removed
