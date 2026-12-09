@@ -10,9 +10,9 @@ Abstract Conclusions,,6,1,16,8,Abstract.csv,"The included studies only looked at
 Sample Size,,8,5,12,9,Sample.csv,
 Increased,Sample Size,6,4,9,10,Sample.csv,
 Decreased,Sample Size,3,2,5,11,Sample.csv,
-Sample Size Calculation,,6,3,12,12,SScalculation.csv,
-Added,Sample Size Calculation,6,3,12,13,SScalculation.csv,
-Removed,Sample Size Calculation,6,3,12,14,SScalculation.csv,
+Sample Size Calculation,,5,1,10,12,SScalculation.csv,
+Added,Sample Size Calculation,4,1,9,13,SScalculation.csv,
+Removed,Sample Size Calculation,0,0,1,14,SScalculation.csv,
 Numerical Results,,31,26,37,15,Numerical.csv,"In this analysis we grouped studies that reported changes, additions or removals of any numerical values reported in the study.<br>Studies did not check whether added or removed numbers (pre-)existed in supplementary materials or were moved there."
 Statistical Significance,,7,3,12,16,Significance.csv,
 Study Conclusions,,2,1,4,17,Conclusions.csv,
