@@ -8,9 +8,11 @@ Authors Removed,Authorship,3,1,5,6,Authorship.csv,
 Corresponding Author Change,Authorship,12,3,26,7,Authorship.csv,
 Abstract Conclusions,,6,1,16,8,Abstract.csv,"The included studies only looked at how conclusions were phrased in the abstracts."
 Sample Size,,8,5,12,9,Sample.csv,
-Increase,Sample Size,6,4,9,10,Sample.csv,
-Decrease,Sample Size,3,2,5,11,Sample.csv,
+Increased,Sample Size,6,4,9,10,Sample.csv,
+Decreased,Sample Size,3,2,5,11,Sample.csv,
 Sample Size Calculation,,6,3,12,12,SScalculation.csv,
+Added,Sample Size Calculation,6,3,12,12,SScalculation.csv,
+Removed,Sample Size Calculation,6,3,12,12,SScalculation.csv,
 Numerical Results,,31,26,37,13,Numerical.csv,"In this analysis we grouped studies that reported changes, additions or removals of any numerical values reported in the study.<br>Studies did not check whether added or removed numbers (pre-)existed in supplementary materials or were moved there."
 Statistical Significance,,7,3,12,14,Significance.csv,
 Study Conclusions,,2,1,4,15,Conclusions.csv,
