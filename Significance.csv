@@ -1,9 +1,18 @@
-﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear
-Hopewell,2014,Hopewell2014,3,93,Clinical Trials (BMC),submitted vs last revised,2012
-Oikonomidi,2020,Oikonomidi2020,16,66,COVID 19 (medRxiv),first preprinted vs published,2020
-Bero,2021,Bero2021,3,67,COVID 19 (medRxiv),first preprinted vs published,2020
-Shi,2021,Shi2021,2,37,Medicine (medRxiv),last preprinted vs published,2019 to 2020
-Zeraatkar,2022,Zeraatkar2022,1,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021
-Morin,2023,Morin2023,5,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022
-Sommer,2023,Sommer2023,7,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021
-Davidson,2024,Davidson2024,1,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022
+﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
+Hopewell,2014,Hopewell2014,3,93,Clinical Trials (BMC),submitted vs last revised,2012,added secondary outcomes,Secondary Outcome 
+Oikonomidi,2020,Oikonomidi2020,16,66,COVID 19 (medRxiv),first preprinted vs published,2020,effect estimate or p value change,
+Bero,2021,Bero2021,3,67,COVID 19 (medRxiv),first preprinted vs published,2020,p value significance change or multivariate models with different significant variables,
+Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,p value significance change,P Value Significance Change
+Bero,2021,Bero2021,2,67,COVID 19 (medRxiv),first preprinted vs published,2020,multivariate models with different significant variables,Significant Predictors Change
+Shi,2021,Shi2021,2,37,Medicine (medRxiv),last preprinted vs published,2019 to 2020,discordant direction of effect or statistical significance, 
+Zeraatkar,2022,Zeraatkar2022,1,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,higher than 15% difference in the reported effect size,
+Morin,2023,Morin2023,8,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,change in primary outcome effect size or secondary outcome significance,
+Morin,2023,Morin2023,8,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,change in primary outcome effect size,Primary Outcome Effect Size
+Morin,2023,Morin2023,5,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,secondary outcome significance,Secondary Outcome Significance
+Sommer,2023,Sommer2023,7,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,p value significance change or effect estimates differing more than 25%,
+Sommer,2023,Sommer2023,0,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,p value significance change,P Value Significance Change
+Sommer,2023,Sommer2023,7,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,effect estimates differing more than 25%,Effect Size Change
+Davidson,2024,Davidson2024,1,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,statistical significance or direction of effect,
+Davidson,2024,Davidson2024,0,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,statistical significance,P Value Significance Change
+Davidson,2024,Davidson2024,1,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,direction of effect,Effect Direction
+Mikulic,2025,Mikulic2025,2,50,Nursing,first preprinted vs published,2019 to 2021,numerical values change,
