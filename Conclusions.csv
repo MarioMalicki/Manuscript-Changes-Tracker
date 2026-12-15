@@ -1,9 +1,21 @@
-﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear
-Pierie,1996,Pierie1996,1,50,General Medicine,submitted vs published,1994
-Hopewell,2014,Hopewell2014,0,93,Clinical Trials (BMC),submitted vs last revised,2012
-Janda,2022,Janda2022,21,547,Medicine (medRxiv),last preprinted vs published,2020
-Bai,2023,Bai2023,2,119,COVID 19 (Multiple servers),first preprinted vs published,2021 to 2022
-Morin,2023,Morin2023,4,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022
-Sommer,2023,Sommer2023,5,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021
-Davidson,2024,Davidson2024,0,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022
-Sterian,2024,Sterian2024,3,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024
+﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials (BMC),submitted vs last revised,2012,added or subtracted conclusions,
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials,submitted vs last revised,2012,added conclusions,Added
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials,submitted vs last revised,2012,subtracted conclusions,Removed
+Hopewell,2014,Hopewell2014,30,93,Clinical Trials,submitted vs last revised,2012,altered conclusions,Altered
+Bai,2023,Bai2023,2,119,COVID 19 (Multiple servers),first preprinted vs published,2021 to 2022,conclusion direction changed,
+Bai,2023,Bai2023,8,119,COVID 19 (Multiple servers),first preprinted vs published,2021 to 2022,non identical conclusion,Non-identical
+Morin,2023,Morin2023,4,21,COVID 19 (bio/medRxiv/Research Square),preprinted vs published,2020 to 2022,additional outcomes and direction change
+Sommer,2023,Sommer2023,5,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,major change,
+Sommer,2023,Sommer2023,68,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,minor and major change,Non-identical
+Sommer,2023,Sommer2023,63,161,Preventive Medicine (medRxiv),first preprinted vs published,2020 to 2021,minor change,Wording Change
+Davidson,2024,Davidson2024,0,109,COVID 19 RCTs (medRxiv),first preprinted vs published,2020 to 2022,overall conclusions,
+Sterian,2024,Sterian2024,3,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024,conculsion reversal,
+Sterian,2024,Sterian2024,8,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024,softening or strengthening,Minor
+Sterian,2024,Sterian2024,32,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024,minor, major or massive changes,Non-identical
+Mikulic,2025,Mikulic2025,2,50,Nursing,first preprinted vs published,2019 to 2021,effect changed direction,
+Mikulic,2025,Mikulic2025,36,50,Nursing,first preprinted vs published,2019 to 2021,nonidentical,Non-identical
+Mikulic,2025,Mikulic2025,2,50,Nursing,first preprinted vs published,2019 to 2021,information added,Added
+Mikulic,2025,Mikulic2025,3,50,Nursing,first preprinted vs published,2019 to 2021,information removed,Removed
+Mikulic,2025,Mikulic2025,1,50,Nursing,first preprinted vs published,2019 to 2021,information added and removed,Added and Removed
+Mikulic,2025,Mikulic2025,28,50,Nursing,first preprinted vs published,2019 to 2021,stylistic changes,Stylistic Changes
