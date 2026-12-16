@@ -1,10 +1,23 @@
-﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear
-Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012
-Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018
-Bero,2021,Bero2021,10,67,COVID 19 (medRxiv),first preprinted vs published,2020
-Shi,2021,Shi2021,8,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020
-Itani,2022,Itani2022,70,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021
-Kazi,2022,Kazi2022,27,84,Imaging diagnostic test accuracy,submitted vs last revised,2014 to 2020
-Zeraatkar,2022,Zeraatkar2022,4,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021
-Hudda,2023,Hudda2023,0,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021
-Sterian,2024,Sterian2024,17,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024
+﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
+Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added or subtracted,
+Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added,Added
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials (BMC),submitted vs last revised,2012,subtracted,Removed
+Hopewell,2014,Hopewell2014,15,93,Clinical Trials (BMC),submitted vs last revised,2012,not reported,Not reported
+Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,changes in funding sources,
+Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,added,Added
+Bero,2021,Bero2021,20,67,COVID 19 (medRxiv),first preprinted vs published,2020,changes in funding sources,
+Bero,2021,Bero2021,10,67,COVID 19 (medRxiv),first preprinted vs published,2020,discrepancies between sources,Discrepancies
+Bero,2021,Bero2021,8,67,COVID 19 (medRxiv),first preprinted vs published,2020,reported in preprint only,Removed
+Bero,2021,Bero2021,2,67,COVID 19 (medRxiv),first preprinted vs published,2020,reported in journal publication only,Added
+Bero,2021,Bero2021,4,67,COVID 19 (medRxiv),first preprinted vs published,2020,additional funding sources in journal publication,Expanded
+Bero,2021,Bero2021,0,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in preprint provides more detail,Style Narrowed
+Bero,2021,Bero2021,0,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in journal provides more detail,Style Expanded
+Bero,2021,Bero2021,24,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred having no funding,Declared Having No Funding
+Bero,2021,Bero2021,32,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred public or non-for-profit funding,Declared Public Funding
+Bero,2021,Bero2021,3,67,COVID 19 (medRxiv),first preprinted vs published,2020,not reported,Not reported
+Shi,2021,Shi2021,8,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,
+Itani,2022,Itani2022,70,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,
+Kazi,2022,Kazi2022,27,84,Imaging diagnostic test accuracy,submitted vs last revised,2014 to 2020,
+Zeraatkar,2022,Zeraatkar2022,4,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,
+Hudda,2023,Hudda2023,0,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,
+Sterian,2024,Sterian2024,17,60,Mpox (medRxiv),first preprinted vs published,2022 to 2024,
