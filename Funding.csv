@@ -1,41 +1,44 @@
 ﻿author,year,authoryear,cases,total,discipline,comparison,sampleyear,outcome,grouping
-Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added or subtracted,
-Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added,None Reported Changed to Reported
-Hopewell,2014,Hopewell2014,0,93,Clinical Trials (BMC),submitted vs last revised,2012,subtracted,Reported Changed to None Reported
-Hopewell,2014,Hopewell2014,15,93,Clinical Trials (BMC),submitted vs last revised,2012,not reported,Not reported
-Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,changes in funding sources,
-Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,added,None Reported Changed to Reported
-Bero,2021,Bero2021,20,67,COVID 19 (medRxiv),first preprinted vs published,2020,changes in funding sources,
-Bero,2021,Bero2021,10,67,COVID 19 (medRxiv),first preprinted vs published,2020,discrepancies between sources,Discrepancies
-Bero,2021,Bero2021,8,67,COVID 19 (medRxiv),first preprinted vs published,2020,reported in preprint only,Reported Changed to None Reported
-Bero,2021,Bero2021,2,67,COVID 19 (medRxiv),first preprinted vs published,2020,reported in journal publication only,None Reported Changed to Reported
-Bero,2021,Bero2021,4,67,COVID 19 (medRxiv),first preprinted vs published,2020,additional funding sources in journal publication,Expanded
-Bero,2021,Bero2021,0,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in preprint provides more detail,Style Narrowed
-Bero,2021,Bero2021,0,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in journal provides more detail,Style Expanded
-Bero,2021,Bero2021,24,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred having no funding,Declared Having No Funding
-Bero,2021,Bero2021,32,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred public or non-for-profit funding,Declared Public Funding
-Bero,2021,Bero2021,3,67,COVID 19 (medRxiv),first preprinted vs published,2020,not reported,Not reported
+Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added or subtracted founding souces and role of funders,Funding Sources Changes
+Hopewell,2014,Hopewell2014,5,93,Clinical Trials (BMC),submitted vs last revised,2012,added founding souces and role of funders,Funding Statement with Funding Source Added
+Hopewell,2014,Hopewell2014,67,93,Clinical Trials (BMC),submitted vs last revised,2012,changed founding souces and role of funders,Identical Statement (Does Not Include Statement Missing)
+Hopewell,2014,Hopewell2014,4,93,Clinical Trials (BMC),submitted vs last revised,2012,altered founding souces and role of funders,Wording changes
+Hopewell,2014,Hopewell2014,0,93,Clinical Trials (BMC),submitted vs last revised,2012,subtracted founding souces and role of funders,Funding Statement with Funding Source Removed
+Hopewell,2014,Hopewell2014,15,93,Clinical Trials (BMC),submitted vs last revised,2012,not reported founding souces and role of funders,Funding Statement Missing
+Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,changes in funding sources,Funding Sources Changes
+Carneiro,2020,Carneiro2020,5,56,Life (bioRxiv),first preprinted vs published,2016 to 2018,added,Funding Statement with Funding Source Added
+Bero,2021,Bero2021,20,67,COVID 19 (medRxiv),first preprinted vs published,2020,changes in funding sources,Funding Sources Changes
+Bero,2021,Bero2021,10,67,COVID 19 (medRxiv),first preprinted vs published,2020,discrepancies in content,Discrepancies
+Bero,2021,Bero2021,8,67,COVID 19 (medRxiv),first preprinted vs published,2020,source reported in preprint only,Funding Statement with Funding Source Removed
+Bero,2021,Bero2021,2,67,COVID 19 (medRxiv),first preprinted vs published,2020,source reported in journal publication only,Funding Statement with Funding Source Added
+Bero,2021,Bero2021,4,67,COVID 19 (medRxiv),first preprinted vs published,2020,additional funding sources in journal publication,More Funders Added 
+Bero,2021,Bero2021,1,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in preprint provides more detail,Style Narrowed
+Bero,2021,Bero2021,2,67,COVID 19 (medRxiv),first preprinted vs published,2020,funding statement in journal provides more detail,Style Expanded
+Bero,2021,Bero2021,24,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred having no funding,Statement Declaring No Funding
+Bero,2021,Bero2021,32,67,COVID 19 (medRxiv),first preprinted vs published,2020,decalred public or non-for-profit funding,Statement Declaring Public Funding
+Bero,2021,Bero2021,3,67,COVID 19 (medRxiv),first preprinted vs published,2020,not reported in either version,Funding Statement Missing
 Shi,2021,Shi2021,8,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,discordant funding statments,
-Shi,2021,Shi2021,34,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,identical funding statments,Identical
-Shi,2021,Shi2021,5,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,not reported,Not reported
-Shi,2021,Shi2021,0,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,reported in preprint only,Reported Changed to None Reported
-Shi,2021,Shi2021,1,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,reported in journal publication only,None Reported Changed to Reported
-Shi,2021,Shi2021,3,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,additional funding sources in journal publication,Expanded
-Shi,2021,Shi2021,1,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,additional funding sources in preprint publication,Narrowed
-Shi,2021,Shi2021,3,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,some added some removed,Mixed
-Itani,2022,Itani2022,70,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement differences,
-Itani,2022,Itani2022,18,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding Statement Added (there was none),Funding Statement Added (there was none)
-Itani,2022,Itani2022,13,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding Statement with Funding Info Added (there was none),Funding Statement with Funding Info Added (there was none)
-Itani,2022,Itani2022,5,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding Statement of No Funding Added (there was none),Funding Statement of No Funding Addeded (there was none)
-Itani,2022,Itani2022,2,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding Statement Removed (there was one),Funding Statement Removed (there was one)
-Itani,2022,Itani2022,2,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding Statement of No Funding Removed (there was one),Funding of No Funding Statement Removed (there was one)
-Itani,2022,Itani2022,7,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funder(s) Added (there was none),Funder(s) Added (there were none)
-Itani,2022,Itani2022,0,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funder(s) Removed (there were some),Funder(s) Removed (there were some)
-Itani,2022,Itani2022,38,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Additional funding reported in journal publication,Expanded
-Itani,2022,Itani2022,10,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Additional funding reported in preprint,Narrowed
-Itani,2022,Itani2022,15,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Change of a funders role,Funder Role Change
-Itani,2022,Itani2022,12,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,decalred having no funding (in both versions),Declared Having No Funding (in both versions)
+Shi,2021,Shi2021,7,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,discordant funding sources,Funding Sources Changes
+Shi,2021,Shi2021,34,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,identical funding statments,Identical Statement (Does Not Include Statement Missing)
+Shi,2021,Shi2021,5,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,no funding statment,Funding Statement Missing
+Shi,2021,Shi2021,0,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,reported in preprint only,Funding Statement Removed
+Shi,2021,Shi2021,1,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,reported in journal publication only,Funding Statement Added
+Shi,2021,Shi2021,3,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,additional funding sources in journal publication,More Funders Added 
+Shi,2021,Shi2021,1,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,additional funding sources in preprint publication,Some Funders Removed
+Shi,2021,Shi2021,3,47,Medicine (medRxiv),last preprinted vs published,2019 to 2020,some added some removed,Some Funders Added Some Removed
+Itani,2022,Itani2022,90,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,discordant funding statments,
+Itani,2022,Itani2022,68,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,discordant funding sources,Funding Sources Changes
+Itani,2022,Itani2022,2,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement of no nunding removed,Funding Statement of No Funding Removed
+Itani,2022,Itani2022,18,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement added,Funding Statement Added
+Itani,2022,Itani2022,13,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement with funding source added,Funding Statement with Funding Source Added 
+Itani,2022,Itani2022,5,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,Funding statement of no funding added,Funding Statement of No Funding Addeded
 Itani,2022,Itani2022,7,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement missing,Funding Statement Missing
+Itani,2022,Itani2022,0,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement with funding changed to no funding,Funding Statement with Funding Changed to No Funding
+Itani,2022,Itani2022,7,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,funding statement of no funding changed to funded,Funding Statement of No Funding Changed to Funded
+Itani,2022,Itani2022,12,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,decalred having no funding in both versions,Funding Statement of No Funding
+Itani,2022,Itani2022,38,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,studies with added funders,More Funders Added
+Itani,2022,Itani2022,10,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,studies with removed funders,Some Funders Removed
+Itani,2022,Itani2022,15,200,Life and Medicine (bio/medRxiv),first preprinted vs published,2020 to 2021,studies with a change in the reported role of funder,Funder Role Change
 Kazi,2022,Kazi2022,27,84,Imaging diagnostic test accuracy,submitted vs last revised,2014 to 2020,
 Zeraatkar,2022,Zeraatkar2022,4,74,Medicine (Multiple servers),first preprinted vs published,2020 to 2021,
 Hudda,2023,Hudda2023,0,19,COVID 19 Prediction Models (arXiv/bio/medRxiv),last preprinted vs published,2020 to 2021,
